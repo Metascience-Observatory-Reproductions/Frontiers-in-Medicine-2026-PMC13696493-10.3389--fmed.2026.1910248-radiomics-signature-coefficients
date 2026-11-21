@@ -1,0 +1,13 @@
+row,Feature,Std. coeff._published,Std. coeff._generated,Std. coeff._diff
+1,original_glcm_Correlation,0.238,0.23813245864595114,-1.32e-04
+2,original_glszm_LargeAreaEmphasis,-0.048,-0.047798216891889705,-2.02e-04
+3,original_glrlm_LongRunHighGrayLevelEmphasis,-0.133,-0.13268449847619865,-3.16e-04
+4,original_firstorder_Kurtosis,0.162,0.16208855550915535,-8.86e-05
+5,original_glcm_Imc1,0.289,0.28857973463553954,4.20e-04
+6,original_firstorder_Entropy,-0.071,-0.07088545474270802,-1.15e-04
+7,original_ngtdm_Coarseness,-0.053,-0.053475162499568976,4.75e-04
+8,original_shape_Sphericity,0.240,0.23999451378324027,5.49e-06
+9,original_glcm_Contrast,-0.305,-0.3046192246815099,-3.81e-04
+10,original_glszm_ZoneVariance,-0.530,-0.5300342263059884,3.42e-05
+11,original_glrlm_RunVariance,0.138,0.13824365196233548,-2.44e-04
+12,original_firstorder_10Percentile,-0.235,-0.23469803829075778,-3.02e-04

@@ -1,0 +1,9 @@
+Screen of the numeric columns of Tables 2-7 (screen/T<k>.csv = Table <k>; numbers split from 'a +/- b' and 'a (lo-hi)' cells)
+rngdetect 0.1.0, main index, CPU, matchers ordered, sorted, trend; SD columns taken as absolute values
+
+T2: 6 columns screened, 1 hit(s); Std. coeff._0 -> numpy_pcg64:normal seed 11 positions 12-23
+T3: 20 columns screened, 0 hit(s)
+T4: 4 columns screened, 0 hit(s)
+T5: 0 columns screened, 0 hit(s)
+T6: 5 columns screened, 0 hit(s)
+T7: 0 columns screened, 0 hit(s)

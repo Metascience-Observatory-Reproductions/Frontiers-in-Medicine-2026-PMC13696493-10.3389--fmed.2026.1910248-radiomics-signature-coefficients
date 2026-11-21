@@ -1,0 +1,13 @@
+Feature,Seq.,Class,ICC,Std. coeff.,LNM-,LNM+,Direction
+original_glcm_Correlation,ADC,GLCM,0.91,0.238,−0.54 +/−0.90,0.57 +/−0.92,Higher risk
+original_glszm_LargeAreaEmphasis,T2,GLSZM,0.79,−0.048,0.52 +/−0.92,−0.66 +/−0.83,Lower risk
+original_glrlm_LongRunHighGrayLevelEmphasis,DCE,GLRLM,0.92,−0.133,0.41 +/−0.87,−0.64 +/−0.93,Lower risk
+original_firstorder_Kurtosis,T2,First-order,0.90,0.162,−0.42 +/−0.81,0.54 +/−0.93,Higher risk
+original_glcm_Imc1,ADC,GLCM,0.92,0.289,−0.42 +/−0.83,0.73 +/−0.88,Higher risk
+original_firstorder_Entropy,DCE,First-order,0.82,−0.071,0.46 +/- 0.89,−0.57 +/−0.83,Lower risk
+original_ngtdm_Coarseness,T1,NGTDM,0.80,−0.053,0.42 +/−0.87,−0.65 +/−1.02,Lower risk
+original_shape_Sphericity,T2,Shape,0.90,0.240,−0.32 +/−0.86,0.51 +/−1.09,Higher risk
+original_glcm_Contrast,ADC,GLCM,0.93,−0.305,0.49 +/−0.85,−0.64 +/−0.86,Lower risk
+original_glszm_ZoneVariance,DCE,GLSZM,0.96,−0.530,0.38 +/−0.83,−0.59 +/- 0.89,Lower risk
+original_glrlm_RunVariance,T2,GLRLM,0.95,0.138,−0.38 +/−0.90,0.58 +/−0.76,Higher risk
+original_firstorder_10Percentile,ADC,First-order,0.83,−0.235,0.37 +/−0.88,−0.63 +/−0.84,Lower risk
